@@ -1,3 +1,4 @@
+markdown
 # Project Awesome
 
 This is the initial description of our project.
@@ -7,6 +8,11 @@ Alice updated this line: It's now super stable and ready for use!
 ## Setup
 To get started, clone the repository.
 Alice added this: Install dependencies with `npm install`.
+Bob updated this line: It's under active development and very cutting-edge!
+
+## Setup
+To get started, clone the repository.
+Bob added this: Configure environment variables.
 
 ## Usage
 Run the main application.
